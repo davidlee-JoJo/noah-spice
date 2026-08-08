@@ -1,0 +1,20 @@
+{
+  "name": "noah-spice",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Web-based SPICE circuit simulator with graphical schematic editor and oscilloscope output",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "eecircuit-engine": "^1.7.0",
+    "lit": "^3.2.0",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
